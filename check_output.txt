@@ -1,0 +1,21 @@
+A N=3 formula and the value 1/16 confirmed; N=4 formula (1), identities (2)-(5) and the bound Q >= 1/45 + 4t/45 + t^2/180 confirmed on 60 random rational configurations
+ALL CHECKS PASSED: A
+B N=11: exact I = 2.027871332486951e-05, log B_2 = N + log I = 0.194061173227, |sum w| = 0.017469; log(I*(N+1)) = -8.321032176985, best balanced value found = -8.320918284425, difference = 1.139e-04
+B N=13: exact I = 2.726577524899908e-06, log B_2 = N + log I = 0.187536610868, |sum w| = 0.010783; log(I*(N+1)) = -10.173406059516, best balanced value found = -10.173363334561, difference = 4.272e-05
+ALL CHECKS PASSED: B
+C N=4: 676 starts; best log(I*(N+1)) -2.197224577336 with |sum w| = 5.60e-12; best balanced -2.197224577336; gap 0.00e+00
+C N=10: 190 starts; best log(I*(N+1)) -7.415945766549 with |sum w| = 6.75e-09; best balanced -7.415945766549; gap 0.00e+00
+C N=11: 112 starts; best log(I*(N+1)) -8.321032176985 with |sum w| = 1.75e-02; best balanced -8.320918284425; gap 1.14e-04
+C N=12: 171 starts; best log(I*(N+1)) -9.259130536146 with |sum w| = 9.58e-11; best balanced -9.259130536146; gap -1.78e-15
+C N=13: 108 starts; best log(I*(N+1)) -10.173406059516 with |sum w| = 1.08e-02; best balanced -10.173363334561; gap 4.27e-05
+ALL CHECKS PASSED: C
+D N=5: bipyramid log(I*(N+1)) = -2.995732273554 = log(2^(3-N)/N); best of 150 random starts -2.995732273554
+D N=6: bipyramid log(I*(N+1)) = -3.871201010908 = log(2^(3-N)/N); best of 150 random starts -3.871201010908
+D N=7: bipyramid log(I*(N+1)) = -4.718498871295 = log(2^(3-N)/N); best of 150 random starts -4.718498871295
+D N=8: antiprism candidate of the source paper log f(t*) = -5.610549364517; best of 150 random starts -5.610549364517
+ALL CHECKS PASSED: D
+E bipyramid N=7: f = (2/7)/32 = 1/112 exactly; uniform latitude mode: first variation 0, d2 log f/|v|^2 = 2*(20/7)/(2/7)/5 = 4
+E latitude mode cos(2 theta_k): first and second variation are exactly 0
+E latitude mode cos(2 theta_k - 2 pi/5): first and second variation are exactly 0
+E latitude mode sum of both: first and second variation are exactly 0
+ALL CHECKS PASSED: E
